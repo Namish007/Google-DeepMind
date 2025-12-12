@@ -1,0 +1,8 @@
+{
+  "name": "HealthLens",
+  "description": "Bringing clarity to everyday health concerns. HealthLens analyzes symptoms, scans labels for conflicts, and structures your health notes using Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
